@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="white-text">Welcome {{session['user']}} 👋</h1>
+    <h2 class="white-text">Select a Quiz Topic</h2>
+
+    <a href="/quiz/C"><button>C Programming</button></a>
+    <a href="/quiz/Python"><button>Python</button></a>
+    <a href="/quiz/HTML"><button>HTML</button></a>
+    <a href="/quiz/CSS"><button>CSS</button></a>
+    <a href="/quiz/Space"><button>Space</button></a>
+
+    <a href="/logout"><button style="background:red;">Logout</button></a>
+
+</div>
+
+</body>
+</html>

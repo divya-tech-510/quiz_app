@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background-image: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 550px;
+
+    background: rgba(0,0,0,0.8);
+    padding: 30px;
+    border-radius: 15px;
+
+    text-align: center;
+    color: white;
+}
+
+/* ===== INPUT BOX ===== */
+input {
+    width: 95%;
+    padding: 16px;
+    margin: 12px 0;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 95%;
+    padding: 12px;
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+    color: white;
+    cursor: pointer;
+}
+
+/* ===== QUIZ OPTIONS FIX ===== */
+.option-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 8px;   /* 🔥 FIX DOT CLOSE TO TEXT */
+
+    padding: 10px;
+    margin: 8px 0;
+
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.option-box input[type="radio"] {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+
+    accent-color: #00c6ff;
+}
+
+/* ===== QUESTION TEXT ===== */
+.question-text {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* ===== REVIEW BOX ===== */
+.review-box {
+    text-align: left;
+    padding: 10px;
+    margin: 10px 0;
+
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+/* ===== CERTIFICATE DESIGN ===== */
+.certificate-box {
+    text-align: center;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    border: 3px solid gold;
+
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+}
+
+/* ===== CERTIFICATE TITLE ===== */
+.certificate-title {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: gold;
+
+    text-shadow: 0 0 10px rgba(255,215,0,0.6);
+
+    margin-bottom: 15px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Review Answers</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>📋 Review Answers</h2>
+
+    {% for a in answers %}
+
+    <div class="review-box">
+
+        <p><b>Question:</b> {{a.question}}</p>
+
+        <p style="color:#00c6ff;">
+            ✔ Your Answer: {{a.your_answer}}
+        </p>
+
+        <p style="color:#00ff99;">
+            ✔ Correct Answer: {{a.correct_answer}}
+        </p>
+
+        <hr style="opacity:0.3;">
+
+    </div>
+
+    {% endfor %}
+
+    <a href="/home"><button>🏠 Home</button></a>
+
+</div>
+
+</body>
+</html>

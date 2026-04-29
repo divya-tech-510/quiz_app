@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎯 Your Score: {{score}} / 10</h1>
+
+    <h2 class="slogan">{{msg}}</h2>
+
+    <h3 class="slogan">🔥 Keep Learning & Improving!</h3>
+
+    <a href="/certificate"><button>🏆 Download Certificate</button></a>
+
+    <a href="/review"><button>📋 Review Answers</button></a>
+
+    <a href="/home"><button>🏠 Home</button></a>
+
+    <a href="/logout"><button style="background:red;">🚪 Logout</button></a>
+
+</div>
+
+</body>
+</html>

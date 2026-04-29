@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Question {{i+1}} / 10</h2>
+
+    <p class="question-text">{{q['q']}}</p>
+
+    <form method="POST" action="/submit">
+
+        <div class="options">
+
+            {% for opt in q['options'] %}
+            <label class="option-box">
+                <input type="radio" name="answer" value="{{opt}}" required>
+                {{opt}}
+            </label>
+            {% endfor %}
+
+        </div>
+
+        <button>Next Question</button>
+    </form>
+
+</div>
+
+</body>
+</html>

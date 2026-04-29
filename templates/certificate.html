@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certificate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container certificate-box">
+
+    <div class="certificate-title">🎓 CERTIFICATE OF COMPLETION</div>
+
+    <h2>Presented To</h2>
+
+    <h1 style="color:white; font-size:30px;">
+        {{user}}
+    </h1>
+
+    <p style="color:white;">
+        For successfully completing the Quiz Application
+    </p>
+
+    <h3 style="color:white;">
+        Score: {{score}} / 10
+    </h3>
+
+    <p style="color:lightgreen; font-size:18px;">
+        🎉 Congratulations on your achievement!
+    </p>
+
+    <a href="/home">
+        <button>🏠 Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>
